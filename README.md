@@ -1,3 +1,8 @@
+> **ARCHIVADO (2-dic-2026). No usar.** Este es el design system v1 (junio de 2026) y ya no es la referencia.
+> La fuente de verdad de la marca es el Design System v2 «El camino», en el repo de la web:
+> `TechKampe/web` → `docs/design-system-v2/README.md` y `components/v2/v2.css`.
+> En Claude, usa el design system «Kämpe Design System» (default de la organización).
+
 # Kämpe Design System
 
 Production stylesheet for the Kämpe brand — navy + white base with cinematic boldness: deep-navy stage, heavy Manrope-caps display layer, Instrument Serif for soul, yellow as the single accent.
